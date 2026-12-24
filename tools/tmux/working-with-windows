@@ -1,0 +1,10 @@
+#Concept
+We can run multiple programs inside a session and keep it organized with it's own windows, like we have tabs on each page of a website.
+
+-> Intially when we create a session, then by default one session is created for us.
+-> Creating a window with name with new session -: tmux new -s basic -n shell -> -n (is used to name the window) -s (is for session naming).
+-> Creating a window within a session -: prefix + c (to create a window by default it gives program name which is running as windows name).
+-> Renaming current window -: prefix + , (status bar will change and ask to enter the new name).
+-> Toggling between window -: either via prefix + n (for next window), prefix + p (for previous window) or prefix + number (by default 0 based) to toggle between windows.
+-> Finding window by names -: prefix + f
+-> List all the windows of all the sessions -: prefix + w

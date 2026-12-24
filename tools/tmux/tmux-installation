@@ -1,0 +1,4 @@
+#Concept
+How to install the tmux?
+-> We can use package installer to install it or directly from source itself.
+Ex-: brew install tmux, apt -get install tmux etc

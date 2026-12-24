@@ -1,0 +1,17 @@
+Concept & My Understanding -:
+  Who is Pragmatic Programmer?
+    -> One who thinks always in bigger context than the current problem context, Like What is the actuall buissness requirement, How it gonna used or by whom etc.
+    -> One who takes the responsibility of work they did and upon any issue propose the fixes and solutions which gonna prevent it from occuring in future.
+    -> One who knows the trade offs to build a good enough software based on the buissness needs. Like sometimes deadline is tighter to deliver the full feature so we do trade offs to release good enough requirements upon discussing with customers.
+    -> One who knows the Knowledge and Communication is equivalent thing and gives importance to both of it, because great idea if poorly presented to others will leave bad impact and can turn down the idea.
+    -> One who embrace the good change and knows the consequences of bad ones.
+
+Problem it Solves -:
+  -> It helps in becoming the promising software engineer.
+
+Connection -:
+  -> These things directly make impact in my day to day work.
+
+Questions -:
+  -> I had one about what is this bigger context, what is the boundary of it? -> It all boils down to listing things we gonna impact the problem we working on.
+  Ex -: Building an Api -> Why it's getting build, who gonna use it, what if some error occured, what if it get exposed to unintended people or system etc 

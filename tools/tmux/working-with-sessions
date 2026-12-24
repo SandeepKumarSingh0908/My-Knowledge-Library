@@ -1,0 +1,13 @@
+#Concept
+-> We can start the tmux using (tmux) and stop it using (exit) commands from the given session.
+-> Session started with tmux commands will be given a numeric name like 0,1,2,3 etc.
+-> Sessions without name is harder to manage when there's is plenty of sessions are ongoing.
+-> So to solve this tmux gives option to give name to sessions using tmux new-session -s name or tmux new -s name (shorter one) here name is the session name. ex -> tmux new -s basic.
+-> Unlike the terminal tmux sessions and the programs or processes spwans inside a session keeps on running event though terminal is closed, but in terminal if it's closed then all the programs running inside of it got terminated. This is one of the most important feature of tmux. And with this feature we tmux gives option to ATTACH or DETACH from sessions.
+ex-:
+tmux new -s basic -> Creates a session with name basic.
+top -> a program started inside a tmux session named basic.
+ctrl + b (prefix) + d -> This will detach us from the session while top program is running without any interuption (prefix -> Since tmux is running the processes inside of it, So tmux itself needs a way to identify that whether the passed commands are for tmux itself or the processes running inside, So flow is KEYBOARD -> TERMINAL -> TMUX -> PROCESSES(VIM, SHELL, SCRIPTS, ETC), So prefix is the way to solve this, if pressed then commands are for tmux and it won't pass down to processes else it will passed down to processes).
+-> Listing tmux session -> tmux list-sessions or tmux ls.
+-> Attaching to running session -> tmux attach (if only one session is running else it will attach to latest one) or tmux attach -t second_session -> here -t (target session) to second_session (name of second session).
+-> Killing Sessions -> exit or tmux kill-session -t basic.

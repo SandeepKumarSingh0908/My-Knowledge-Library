@@ -1,0 +1,9 @@
+#Concept
+Panes is pretty useful when we want to do N number of things and don't want any to go away from our sight, or to show collectively all work at one place that is being done for a task.
+
+-> Divide panes horizontally -> prefix + %
+-> Divide panes vertically -> prefix + "
+-> Toggle between panes -> prefix + 0 or prefix + arrow keys to move left right top and bottom
+-> By default panes are divided in equal parts of the current pane.
+-> Panes resizing -> some are defaults in tmux which we can explore usnig prefix + spacebar
+-> Closing the panes -> exit keywoards works !!!!!!!
