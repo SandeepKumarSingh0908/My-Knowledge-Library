@@ -1,0 +1,31 @@
+#Concept
+What is good software design principle?
+
+#My Understanding
+It's flooded with ideas and processes which is being shared in form of acronyms, list of rules to follow, patters, videos, talks. And list is huge because it came from years of expirences because of which it's extemely difficult to memoize every principle, rule, acronyms and all.
+But if we really have a close look and understand the philosphy and problem all of them is trying to solve is the same ETC (easy to change).
+
+ETC -> It's an value which gonna tell whether using this principle at certain place or situation will make compelete flow easier to change or harder.
+There can be two scenarios mainly -:
+1. Where we know or expect or predict the change requirements going to come regarding the work we do, and accordingly we write the code which can be easily change to adpat new feature.
+2. Sometime we are not sure what type of change can come so in that case we have to do two things, firstly write the code which can be easily changed or replace later on (sometimes it can be tough), and keep a side note by marking the code and in dev journal so that later if some change is requested then we can evaluate our prediction.#Concept
+What is good software design principle?
+
+#My Understanding
+It's flooded with ideas and processes which is being shared in form of acronyms, list of rules to follow, patters, videos, talks. And list is huge because it came from years of expirences because of which it's extemely difficult to memoize every principle, rule, acronyms and all.
+But if we really have a close look and understand the philosphy and problem all of them is trying to solve is the same ETC (easy to change).
+
+ETC -> It's an value which gonna tell whether using this principle at certain place or situation will make compelete flow easier to change or harder.
+There can be two scenarios mainly -:
+1. Where we know or expect or predict the change requirements going to come regarding the work we do, and accordingly we write the code which can be easily change to adpat new feature.
+2. Sometime we are not sure what type of change can come so in that case we have to do two things, firstly write the code which can be easily changed or replace later on (sometimes it can be tough), and keep a side note by marking the code and in dev journal so that later if some change is requested then we can evaluate our prediction.#Concept
+What is good software design principle?
+
+#My Understanding
+It's flooded with ideas and processes which is being shared in form of acronyms, list of rules to follow, patters, videos, talks. And list is huge because it came from years of expirences because of which it's extemely difficult to memoize every principle, rule, acronyms and all.
+But if we really have a close look and understand the philosphy and problem all of them is trying to solve is the same ETC (easy to change).
+
+ETC -> It's an value which gonna tell whether using this principle at certain place or situation will make compelete flow easier to change or harder.
+There can be two scenarios mainly -:
+1. Where we know or expect or predict the change requirements going to come regarding the work we do, and accordingly we write the code which can be easily change to adpat new feature.
+2. Sometime we are not sure what type of change can come so in that case we have to do two things, firstly write the code which can be easily changed or replace later on (sometimes it can be tough), and keep a side note by marking the code and in dev journal so that later if some change is requested then we can evaluate our prediction.

@@ -1,0 +1,16 @@
+#Concept
+By default tmux has some default settings and weird key bindings, So if we want to do any kind of configuration level changes then for that we need to have a (.tmux.conf) file, either storead at /etc/tmux.conf (for system wide changes on tmux servers) or (~/.tmux.conf for the current user tmux server).
+
+-> Changing Prefix Keybindings
+set -g prefix C-a (set -: is a command to update the configuration, -g for applying to all the tmux sessions for current server or system wide server, prefix what needs to be change, C-a (new value ctrl + a).
+-> Unbinding the previous prefix so that we have a good clean up habbit, not needed but still
+unbind C-b
+-> Loading the changed configuration file to tmux server, There can be two scenarios -:
+1. When already tmux server is running.
+2. Fresh new server start will already pick this up.
+So for all these run command tmux source-file ~/.tmux.conf
+
+-> Changing the default delay
+Sometimes we hit the command for inner processes and it ends up processing by tmux and then to intended process, So we see a lag there.
+Ex-: Opened a file using Vim, then did the insert and then press escape (instantly it won't come because tmux is assuming post escape something is there and it might intended for me, So it will check that and wait for follow up keystrokes then only upon evaluation it will move it to intended process, So to control this we need to change the delay timing).
+set -sg escape-time 1 -> -s (for server configuration) g(for global change) escape-time (is the key name of configuration), 1 (is value in ms which gonna represent the delay).    
